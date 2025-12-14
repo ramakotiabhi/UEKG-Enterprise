@@ -185,7 +185,3 @@ Department-based indexing
 
 Admin dashboard
 
-## 📘 8. License
-
-MIT or Apache — your choice.
-
